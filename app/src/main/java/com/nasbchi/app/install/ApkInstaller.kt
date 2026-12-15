@@ -33,7 +33,7 @@ object ApkInstaller {
             true
         }
 
-    /** نصب بی‌صدا فقط برای Device Owner / Profile Owner یا روت ممکن است. */
+    /** نصب بی‌صدا فقط روی دستگاه Device Owner / Profile Owner یا روت ممکن است. */
     fun isPrivileged(context: Context): Boolean {
         return try {
             val dpm = context.getSystemService(Context.DEVICE_POLICY_SERVICE)
@@ -46,6 +46,10 @@ object ApkInstaller {
 
     /**
      * یک نشست نصب می‌سازد و همهٔ فایل‌ها را در آن می‌نویسد.
+     *
+     * روی دستگاه معمولی سیستم خودش صفحهٔ تأیید را نشان می‌دهد؛ روی دستگاه
+     * Device Owner همان نشست بدون پرسش نصب می‌شود. هر دو مسیر همین کد است.
+     *
      * @return شناسهٔ نشست
      */
     fun install(context: Context, apks: List<File>): Int {
@@ -58,15 +62,6 @@ object ApkInstaller {
         )
         params.setSize(totalSize)
         params.setInstallLocation(PackageInfo.INSTALL_LOCATION_AUTO)
-
-        // فقط روی دستگاه دارای دسترسی ویژه اثر دارد؛ در غیر این صورت سیستم نادیده می‌گیرد
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            try {
-                params.setRequiresUserAction(!isPrivileged(context))
-            } catch (_: Throwable) {
-                // نادیده گرفتن؛ رفتار پیش‌فرض امن است
-            }
-        }
 
         val sessionId = installer.createSession(params)
         try {
