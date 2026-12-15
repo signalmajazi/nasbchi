@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">نصب‌کننده</string>
+
+    <string name="summary_placeholder">هیچ بسته‌ای در حافظه نیست</string>
+    <string name="summary">%1$d بسته  •  حجم کش: %2$s</string>
+    <string name="empty_short">کش خالی است</string>
+
+    <string name="btn_add">افزودن فایل APK</string>
+    <string name="btn_clear">پاک‌سازی کش</string>
+    <string name="switch_auto">نصب خودکار بعد از انتخاب</string>
+
+    <string name="install">نصب</string>
+    <string name="delete">حذف</string>
+
+    <string name="empty">هنوز فایلی اضافه نشده است.\n\nفایل APK یا بستهٔ چندبخشی (XAPK / APKS / APKM) را انتخاب کنید تا آماده و در حافظه ذخیره شود.</string>
+
+    <string name="status_reading">در حال خواندن فایل…</string>
+    <string name="status_copying">آماده‌سازی فایل… %1$d%%</string>
+    <string name="status_extracting">باز کردن بستهٔ چندبخشی… %1$d%%</string>
+    <string name="status_installing">در حال نصب %1$s…</string>
+    <string name="status_waiting">منتظر تأیید نصب از طرف اندروید…</string>
+
+    <string name="msg_installed">نصب با موفقیت انجام شد</string>
+    <string name="msg_install_failed">نصب انجام نشد: %1$s</string>
+
+    <string name="err_import">خطا در خواندن فایل: %1$s</string>
+    <string name="err_busy">یک عملیات در حال انجام است</string>
+    <string name="err_no_file">فایلی انتخاب نشد</string>
+    <string name="err_files_missing">فایل‌های این بسته در حافظه نیستند</string>
+    <string name="err_install_start">شروع نصب ناموفق بود: %1$s</string>
+
+    <string name="dialog_unknown_title">اجازهٔ نصب لازم است</string>
+    <string name="dialog_unknown_message">اندروید برای نصب برنامه از خارج فروشگاه، یک بار اجازهٔ صریح می‌خواهد.\n\nبا زدن «رفتن به تنظیمات»، گزینهٔ «نصب برنامه‌های ناشناس» را برای همین برنامه روشن کنید. بعد از این یک بار، نصب‌ها فقط با یک تأیید انجام می‌شوند.</string>
+    <string name="dialog_unknown_open">رفتن به تنظیمات</string>
+
+    <string name="delete_title">حذف بسته</string>
+    <string name="delete_message">«%1$s» از حافظه حذف شود؟</string>
+
+    <string name="clear_cache_title">پاک‌سازی کش</string>
+    <string name="clear_cache_message">همهٔ بسته‌های ذخیره‌شده حذف شوند؟ این کار فقط فایل‌های آماده‌سازی‌شده را پاک می‌کند و برنامه‌های نصب‌شده دست‌نخورده می‌مانند.</string>
+
+    <string name="cancel">انصراف</string>
+    <string name="yes">بله</string>
+
+    <string name="meta_version">نسخه %1$s</string>
+    <string name="meta_splits">%1$d بخش</string>
+
+</resources>
