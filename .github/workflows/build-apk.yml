@@ -52,7 +52,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build release APK
-        run: ./gradlew :app:assembleRelease --no-daemon --stacktrace
+        run: |
+          set -o pipefail
+          mkdir -p out
+          ./gradlew :app:assembleRelease --no-daemon --stacktrace 2>&1 | tee out/build.log
 
       - name: Rename APK
         run: |
@@ -60,6 +63,16 @@ jobs:
           mkdir -p out
           cp app/build/outputs/apk/release/*.apk out/nasbchi.apk
           ls -lh out/
+
+      - name: Publish build log on failure
+        if: failure()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-log
+          name: build-log
+          body: "لاگ آخرین بیلد ناموفق برای بررسی"
+          files: out/build.log
+          fail_on_unmatched_files: false
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
