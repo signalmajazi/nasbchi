@@ -1,4 +1,4 @@
-# نصب‌کننده (Noqte Installer)
+# نصبچی (Nasbchi)
 
 نصب‌کنندهٔ APK برای اندروید: فایل را انتخاب می‌کنی، برنامه اطلاعاتش را خودش می‌خواند و
 با یک تأیید نصب می‌کند. هیچ برنامهٔ کمکی، فایل‌منیجر، برنامهٔ بازکردن آرشیو یا فروشگاه
@@ -44,6 +44,12 @@
 برنامه **Device Owner** باشد (با ADB یا MDM روی دستگاه نصب شود)، یا دستگاه **روت** باشد.
 در آن حالت `setRequiresUserAction(false)` اعمال می‌شود.
 
+## دانلود
+
+آخرین نسخهٔ آمادهٔ نصب:
+
+**https://github.com/hadinet1400/nasbchi/releases/latest/download/nasbchi.apk**
+
 ## ساخت APK
 
 این پروژه با Gradle و Android SDK ساخته می‌شود. سه راه:
@@ -55,14 +61,15 @@
 
 ```bash
 export ANDROID_HOME=/path/to/android-sdk
-./gradlew :app:assembleDebug
-# خروجی: app/build/outputs/apk/debug/app-debug.apk
+./gradlew :app:assembleRelease
+# خروجی: app/build/outputs/apk/release/app-release.apk
 ```
 
-**۳) گیت‌هاب** — فایل `.github/workflows/build-apk.yml` آماده است؛ با push روی
-`main` یا اجرای دستی workflow، APK به‌عنوان artifact ساخته و آپلود می‌شود.
+**۳) گیت‌هاب** — فایل `.github/workflows/build-apk.yml` آماده است؛ با هر push روی
+`main` یا اجرای دستی workflow، APK ساخته می‌شود، به‌عنوان artifact ذخیره می‌شود و
+به‌صورت Release با لینک دانلود مستقیم منتشر می‌شود.
 
-برای خروجی release با کلید خودتان، فایل `keystore.properties` در ریشه بسازید:
+برای امضای خروجی release با کلید خودتان، فایل `keystore.properties` در ریشه بسازید:
 
 ```properties
 storeFile=release.jks
@@ -71,12 +78,12 @@ keyAlias=...
 keyPassword=...
 ```
 
-اگر این فایل نباشد، خروجی release با کلید debug امضا می‌شود تا برای تست قابل نصب باشد.
+اگر این فایل نباشد، خروجی release با کلید debug امضا می‌شود تا بدون تنظیم اضافه قابل نصب باشد.
 
 ## ساختار پروژه
 
 ```
-app/src/main/java/com/noqte/installer/
+app/src/main/java/com/nasbchi/app/
 ├── MainActivity.kt              صفحهٔ اصلی، انتخاب فایل، جریان نصب، کش
 ├── data/
 │   ├── ApkImporter.kt           کپی، هش، بازکردن XAPK/APKS، ساخت بستهٔ کش

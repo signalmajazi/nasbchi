@@ -1,4 +1,4 @@
-package com.noqte.installer.ui
+package com.nasbchi.app.ui
 
 import android.graphics.BitmapFactory
 import android.view.LayoutInflater
@@ -6,10 +6,10 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.noqte.installer.R
-import com.noqte.installer.data.CacheEntry
-import com.noqte.installer.databinding.ItemApkBinding
-import com.noqte.installer.util.formatBytes
+import com.nasbchi.app.R
+import com.nasbchi.app.data.CacheEntry
+import com.nasbchi.app.databinding.ItemApkBinding
+import com.nasbchi.app.util.formatBytes
 import java.io.File
 
 class ApkAdapter(

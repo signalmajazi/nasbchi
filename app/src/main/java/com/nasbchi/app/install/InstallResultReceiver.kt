@@ -1,4 +1,4 @@
-package com.noqte.installer.install
+package com.nasbchi.app.install
 
 import android.content.BroadcastReceiver
 import android.content.Context

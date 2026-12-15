@@ -1,4 +1,4 @@
-package com.noqte.installer.data
+package com.nasbchi.app.data
 
 /**
  * یک بستهٔ آمادهٔ نصب که در حافظهٔ داخلی برنامه نگه داشته می‌شود.

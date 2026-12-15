@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.noqte.installer"
+    namespace = "com.nasbchi.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.noqte.installer"
+        applicationId = "com.nasbchi.app"
         minSdk = 23
         targetSdk = 35
         versionCode = 1

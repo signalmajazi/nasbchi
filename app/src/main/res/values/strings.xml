@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">نصب‌کننده</string>
+    <string name="app_name">نصبچی</string>
 
     <string name="summary_placeholder">هیچ بسته‌ای در حافظه نیست</string>
     <string name="summary">%1$d بسته  •  حجم کش: %2$s</string>

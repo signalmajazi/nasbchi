@@ -1,4 +1,4 @@
-package com.noqte.installer
+package com.nasbchi.app
 
 import android.content.Intent
 import android.net.Uri
@@ -12,15 +12,15 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.noqte.installer.data.ApkCache
-import com.noqte.installer.data.ApkImporter
-import com.noqte.installer.data.CacheEntry
-import com.noqte.installer.databinding.ActivityMainBinding
-import com.noqte.installer.install.ApkInstaller
-import com.noqte.installer.install.InstallEvent
-import com.noqte.installer.install.InstallEvents
-import com.noqte.installer.ui.ApkAdapter
-import com.noqte.installer.util.formatBytes
+import com.nasbchi.app.data.ApkCache
+import com.nasbchi.app.data.ApkImporter
+import com.nasbchi.app.data.CacheEntry
+import com.nasbchi.app.databinding.ActivityMainBinding
+import com.nasbchi.app.install.ApkInstaller
+import com.nasbchi.app.install.InstallEvent
+import com.nasbchi.app.install.InstallEvents
+import com.nasbchi.app.ui.ApkAdapter
+import com.nasbchi.app.util.formatBytes
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NoqteInstaller"
+rootProject.name = "Nasbchi"
 include(":app")

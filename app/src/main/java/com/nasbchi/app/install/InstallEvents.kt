@@ -1,4 +1,4 @@
-package com.noqte.installer.install
+package com.nasbchi.app.install
 
 import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.MutableSharedFlow

@@ -1,4 +1,4 @@
 # گیرندهٔ نتیجهٔ نصب از سیستم باید حفظ شود
--keep class com.noqte.installer.install.InstallResultReceiver { *; }
+-keep class com.nasbchi.app.install.InstallResultReceiver { *; }
 
 -keepattributes *Annotation*

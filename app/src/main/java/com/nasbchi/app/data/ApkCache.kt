@@ -1,4 +1,4 @@
-package com.noqte.installer.data
+package com.nasbchi.app.data
 
 import android.content.Context
 import org.json.JSONArray

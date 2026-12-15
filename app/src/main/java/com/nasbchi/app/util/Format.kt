@@ -1,4 +1,4 @@
-package com.noqte.installer.util
+package com.nasbchi.app.util
 
 import java.util.Locale
 

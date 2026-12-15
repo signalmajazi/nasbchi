@@ -1,4 +1,4 @@
-package com.noqte.installer.install
+package com.nasbchi.app.install
 
 import android.content.Context
 import android.content.Intent
@@ -20,7 +20,7 @@ import java.io.FileInputStream
  */
 object ApkInstaller {
 
-    const val ACTION_INSTALL_COMMIT = "com.noqte.installer.INSTALL_COMMIT"
+    const val ACTION_INSTALL_COMMIT = "com.nasbchi.app.INSTALL_COMMIT"
     const val EXTRA_SESSION_ID = "session_id"
 
     private const val BUFFER = 256 * 1024
