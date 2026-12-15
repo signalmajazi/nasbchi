@@ -93,3 +93,9 @@ jobs:
             فایل `nasbchi.apk` را دانلود و روی گوشی نصب کنید.
           files: out/nasbchi.apk
           fail_on_unmatched_files: true
+
+      - name: Remove temporary build-log release
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release delete build-log --yes --cleanup-tag || true
